@@ -10,7 +10,7 @@ Trabalho entre **operação, comercial e tecnologia**: transformo processos manu
 ## Comece por aqui
 | Projeto | O que mostra |
 |---|---|
-| [**portfolio-automacao-ia**](https://github.com/GustavoMonteiro01/portfolio-automacao-ia) | Cases reais anonimizados, com exemplos executáveis: conciliação (por que o grão muda a taxa de falha), **mini-BI em SQL** com modelo estrela e regras de qualidade, webhook idempotente com assinatura HMAC e coleta de API com retry guardando documentos JSON. Testes e CI a cada mudança. |
+| [**portfolio-automacao-ia**](https://github.com/GustavoMonteiro01/portfolio-automacao-ia) | Cases reais anonimizados, com exemplos executáveis: conciliação (por que o grão muda a taxa de falha), **mini-BI em SQL** com modelo estrela e regras de qualidade, webhook idempotente com assinatura HMAC e coleta de API com retry guardando documentos JSON. Inclui dois projetos completos: [**painel de saldos**](https://github.com/GustavoMonteiro01/portfolio-automacao-ia/tree/main/projetos/painel-saldos) (SQL, API e tela) e [**distribuição de leads com IA**](https://github.com/GustavoMonteiro01/portfolio-automacao-ia/tree/main/projetos/distribuicao-leads) (serviço em Python). Testes e CI a cada mudança. |
 | [**ai-agent-company-os**](https://github.com/GustavoMonteiro01/ai-agent-company-os) | Agentes no Claude Code com governança: fichas validadas, um agente revisor separado e hooks que bloqueiam ações perigosas. Limites documentados. |
 
 ## Ferramentas
